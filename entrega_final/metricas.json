@@ -1,0 +1,213 @@
+{
+ "datos": {
+  "registros_red": 1797888,
+  "tramos_red": 658,
+  "tramos": 21,
+  "instantes": 2880,
+  "faltantes_pct": 2.86
+ },
+ "svd": {
+  "energia_modo1": 0.6584,
+  "energia_modo2": 0.1059,
+  "r90": 7
+ },
+ "rangos": {
+  "r_dmd": 13,
+  "p_dmdc": 30,
+  "rmse_test_dmdc_p_r90": 7.952,
+  "rmse_test_dmdc_min": 6.778,
+  "p_min_test": 30
+ },
+ "n_origenes": 212,
+ "n_dias_prueba": 9,
+ "rmse_h_kmh": {
+  "persistencia": [
+   3.911,
+   6.348,
+   7.511,
+   8.43,
+   9.215,
+   9.872,
+   10.441,
+   10.9,
+   11.293,
+   11.823,
+   12.336,
+   12.693,
+   12.979,
+   13.5,
+   14.002,
+   14.277
+  ],
+  "perfil": [
+   6.815,
+   6.765,
+   6.872,
+   6.939,
+   6.811,
+   6.766,
+   6.878,
+   6.939,
+   6.812,
+   6.771,
+   6.867,
+   6.922,
+   6.79,
+   6.74,
+   6.835,
+   6.898
+  ],
+  "dmd": [
+   4.062,
+   5.58,
+   6.273,
+   6.809,
+   7.139,
+   7.428,
+   7.735,
+   7.976,
+   8.16,
+   8.481,
+   8.786,
+   8.972,
+   9.103,
+   9.409,
+   9.705,
+   9.866
+  ],
+  "dmdc": [
+   3.593,
+   5.35,
+   6.03,
+   6.483,
+   6.694,
+   6.846,
+   6.963,
+   7.022,
+   7.043,
+   7.206,
+   7.319,
+   7.324,
+   7.256,
+   7.352,
+   7.44,
+   7.403
+  ]
+ },
+ "rmse_medio_kmh": {
+  "persistencia": 10.967,
+  "perfil": 6.839,
+  "dmd": 7.992,
+  "dmdc": 6.778
+ },
+ "std_origenes_kmh": {
+  "persistencia": 4.746,
+  "perfil": 2.604,
+  "dmd": 3.021,
+  "dmdc": 2.472
+ },
+ "ic95_dmdc_menos_perfil": {
+  "15 min": [
+   -3.734,
+   -2.814
+  ],
+  "1 h": [
+   -0.808,
+   -0.103
+  ],
+  "0–4 h": [
+   -0.293,
+   0.121
+  ]
+ },
+ "cruce_min": 90,
+ "franjas_1h": {
+  "00–06 h": {
+   "Perfil histórico": 10.03,
+   "DMD": 10.02,
+   "DMDc": 9.66,
+   "n orígenes": 53.0
+  },
+  "06–09 h (pico mañana)": {
+   "Perfil histórico": 6.21,
+   "DMD": 6.29,
+   "DMDc": 5.7,
+   "n orígenes": 27.0
+  },
+  "09–17 h": {
+   "Perfil histórico": 5.4,
+   "DMD": 4.91,
+   "DMDc": 4.84,
+   "n orígenes": 72.0
+  },
+  "17–20 h (pico tarde)": {
+   "Perfil histórico": 4.16,
+   "DMD": 4.6,
+   "DMDc": 4.02,
+   "n orígenes": 27.0
+  },
+  "20–24 h": {
+   "Perfil histórico": 6.19,
+   "DMD": 5.86,
+   "DMDc": 5.42,
+   "n orígenes": 33.0
+  }
+ },
+ "eig_max": {
+  "dmd": 0.9581,
+  "dmdc": 0.9231
+ },
+ "contrafactual": {
+  "2022-11-26": {
+   "rmse_obs_vs_lab": 7.636,
+   "rmse_cf_vs_lab": 3.978,
+   "rmse_simreal_vs_obs": 7.065
+  },
+  "2022-11-27": {
+   "rmse_obs_vs_lab": 9.272,
+   "rmse_cf_vs_lab": 4.009,
+   "rmse_simreal_vs_obs": 6.752
+  }
+ },
+ "delta_ci_corredor": {
+  "Américas": {
+   "ΔCI escenario": -0.011,
+   "ΔCI laborable real": -0.084,
+   "n tramos": 5
+  },
+  "Calle 13": {
+   "ΔCI escenario": -0.038,
+   "ΔCI laborable real": -0.052,
+   "n tramos": 4
+  },
+  "Calle 6": {
+   "ΔCI escenario": -0.018,
+   "ΔCI laborable real": -0.049,
+   "n tramos": 2
+  },
+  "Carrera 36": {
+   "ΔCI escenario": -0.035,
+   "ΔCI laborable real": -0.084,
+   "n tramos": 2
+  },
+  "Carrera 50": {
+   "ΔCI escenario": -0.034,
+   "ΔCI laborable real": -0.052,
+   "n tramos": 6
+  },
+  "NQS": {
+   "ΔCI escenario": -0.024,
+   "ΔCI laborable real": -0.084,
+   "n tramos": 2
+  }
+ },
+ "cf_aciertos_signo": [
+  10,
+  12
+ ],
+ "cf_proporcion": 0.393,
+ "cf_dv_kmh": {
+  "escenario": -1.31,
+  "laborables": -3.35
+ }
+}
